@@ -34,11 +34,11 @@
   "devDependencies": {
     "@prefresh/core": "^1.5.11",
     "@prefresh/utils": "^1.2.1",
-    "@rspack/core": "^2.3.2",
-    "@rspack/test-tools": "2.3.2",
+    "@rspack/core": "^2.3.4",
+    "@rspack/test-tools": "2.3.4",
     "@swc/helpers": "0.5.24",
-    "@swc/plugin-prefresh": "^18.0.2",
-    "@types/node": "^24.19.2",
+    "@swc/plugin-prefresh": "^18.0.3",
+    "@types/node": "^24.19.4",
     "heading-case": "^2.0.3",
     "preact": "^10.29.8",
     "rstack": "^0.9.5",
@@ -54,7 +54,7 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.23.0",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
