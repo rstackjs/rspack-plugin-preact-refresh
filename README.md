@@ -158,7 +158,7 @@ new PreactRefreshRspackPlugin({
 
 ## Example
 
-See [examples/preact-refresh](https://github.com/rstackjs/rspack-examples/blob/main/rspack/preact-refresh/rspack.config.js) for the full example.
+See [examples/preact-refresh](https://github.com/rstackjs/rstack-examples/blob/main/rspack/preact-refresh/rspack.config.js) for the full example.
 
 ## Credits
 
