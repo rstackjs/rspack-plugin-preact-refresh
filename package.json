@@ -40,7 +40,7 @@
     "@swc/plugin-prefresh": "^18.0.5",
     "@types/node": "^24.19.5",
     "heading-case": "^2.0.3",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "rstack": "^0.10.2",
     "typescript": "^7.0.2"
   },
